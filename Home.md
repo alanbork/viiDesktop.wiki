@@ -1,3 +1,3 @@
 Welcome to the viiDesktop wiki!
 
-https://github.com/alanbork/viiDesktop/wiki/Visual-changelog
+Keep track of progress with the [Visual change log](https://github.com/alanbork/viiDesktop/wiki/Visual-changelog)!
