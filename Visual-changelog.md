@@ -1,4 +1,12 @@
 # How the project has evolved over time
+
+## 9/20/26 - 0.03
+
+Added a visual diff for edits.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9ccbfb62-833d-4b40-b7c9-d63af5e98009" />
+
+
 ## 9/18/26 - 0.02
 
 Added ui for undoing file edits
