@@ -1,4 +1,10 @@
 # How the project has evolved over time
+## 9/22/26 - 0.04
+
+Much improved visual indicator of chat staleness, plus lots of small tweaks. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/9a971767-5e14-4065-95d1-f299f0d27384" />
+
 
 ## 9/20/26 - 0.03
 
