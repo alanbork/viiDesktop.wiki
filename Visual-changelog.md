@@ -1,8 +1,8 @@
 # How the project has evolved over time
 
 ## 9/28/26 - 0.05
- 
-I have been working on a plug in system but it's not quite ready for prime time so here's a small change that is. Inline color codes.
+
+I have been working on a plug-in system, but it's not quite ready for prime time, so here's a small one that is. Inline color codes. And also handy: a real-time update + estimate of tokens used by a session so you know when to pull the plug mid-turn, if things go off the rails.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d73cd460-00da-4b1d-a673-24c13ca249e5" />
 
