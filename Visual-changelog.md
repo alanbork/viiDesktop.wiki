@@ -1,4 +1,12 @@
 # How the project has evolved over time
+
+## 9/28/26 - 0.05
+ 
+I have been working on a plug in system but it's not quite ready for prime time so here's a small change that is. Inline color codes.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d73cd460-00da-4b1d-a673-24c13ca249e5" />
+
+
 ## 9/22/26 - 0.04
 
 Much improved visual indicator of chat staleness, plus lots of small tweaks. 
