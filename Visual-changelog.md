@@ -1,5 +1,12 @@
 # How the project has evolved over time
 
+## 9/29/26 - 0.06
+
+The project has gotten big enough that there were over 131 chat sessions just for the main app itself. Highlighting the fact that we needed some kind of exploration tool. So I did some work on the properties of a project to make it trivial to expire old chats on demand.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f9c17f42-8f4d-4973-b974-b3a86742a996" />
+
+
 ## 9/28/26 - 0.05
 
 I have been working on a plug-in system, but it's not quite ready for prime time, so here's a small one that is. Inline color codes. And also handy: a real-time update + estimate of tokens used by a session so you know when to pull the plug mid-turn, if things go off the rails.
