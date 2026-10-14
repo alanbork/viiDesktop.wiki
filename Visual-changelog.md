@@ -1,5 +1,7 @@
 # How the project has evolved over time
 
+I'm moving this visual change log to the release page, since it's just a duplicate now.
+
 ## 9/29/26 - 0.06
 
 The project has gotten big enough that there were over 131 chat sessions just for the main app itself. Highlighting the fact that we needed some kind of exploration tool. So I did some work on the properties of a project to make it trivial to expire old chats on demand.
